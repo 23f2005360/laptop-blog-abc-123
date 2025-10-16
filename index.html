@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Laptop Parts Details</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<h1>Laptop Parts Information</h1>
+<div id="partsContainer">
+  <div class="part" data-part="CPU">
+    <h2>CPU</h2>
+    <p>Central Processing Unit: The brain of the computer, responsible for executing instructions.</p>
+  </div>
+  <div class="part" data-part="RAM">
+    <h2>RAM</h2>
+    <p>Random Access Memory: Temporary memory that allows quick access to data for active processes.</p>
+  </div>
+  <div class="part" data-part="SSD">
+    <h2>SSD</h2>
+    <p>Solid State Drive: Storage device that uses flash memory for fast data access and durability.</p>
+  </div>
+  <div class="part" data-part="GPU">
+    <h2>GPU</h2>
+    <p>Graphics Processing Unit: Specialized processor for rendering images, video, and 3D graphics.</p>
+  </div>
+</div>
+<button id="showDetailsButton">Show Details of Selected Part</button>
+<div id="selectedPartDetails" class="hidden">
+  <h3>Details</h3>
+  <p id="partDescription"></p>
+</div>
+<form id="partSelectionForm">
+  <label for="partSelect">Choose a part to learn more:</label>
+  <select id="partSelect" name="part">
+    <option value="CPU">CPU</option>
+    <option value="RAM">RAM</option>
+    <option value="SSD">SSD</option>
+    <option value="GPU">GPU</option>
+  </select>
+</form>
+<script src="script.js"></script>
+</body>
+</html>
